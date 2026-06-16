@@ -1,0 +1,23 @@
+## API preco-teto:
+
+Projeto desenvolvido para criar um arquivos "txt", adicionar informações referente a ativos negociado na bolsa de valores.
+
+### Tecnologias:
+
+<div>
+    <img 
+        alt="node" 
+        title="node"
+        width="30px" 
+        style="padding-right: 10px;" 
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" 
+    />
+    <img 
+        alt="typescript" 
+        title="typescript"
+        width="30px" 
+        style="padding-right: 10px;"
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
+    />
+</div>
+<br>
